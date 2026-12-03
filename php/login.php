@@ -12,9 +12,7 @@ extract($_POST);
 if(isset($b2)) {
 
     $consulta = "SELECT * FROM CLIENTE WHERE LOGIN = '$login'";
-
     $resultado = banco($server, $user, $password, $db, $consulta);
-
     $usuario = $resultado->fetch_assoc();
 
     if($usuario) {

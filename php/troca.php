@@ -12,9 +12,9 @@ extract($_POST);
 
 if(isset($alterar)) {
 
-    if(isset($_SESSION['email'])) {
+    if(isset($_SESSION['troca'])) {
 
-        $login = $_SESSION['email'];
+        $login = $_SESSION['troca'];
 
         $consulta = "SELECT * FROM CLIENTE WHERE LOGIN = '$login'";
         $resultado = banco($server, $user, $password, $db, $consulta);
